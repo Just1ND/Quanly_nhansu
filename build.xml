@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="QUANLY_NHANSU" default="default" basedir=".">
+    <description>Builds, tests, and runs the project QUANLY_NHANSU.</description>
+    <import file="nbproject/build-impl.xml"/>
+    
+    <!-- Thêm classpath cho MySQL Connector -->
+    <target name="-post-init">
+        <property name="libs.mysql-connector-j.classpath" value="lib/mysql-connector-j-8.0.33.jar"/>
+    </target>
+</project>
